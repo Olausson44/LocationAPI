@@ -1,0 +1,5 @@
+GET http://localhost:5238/api/location?city=Karlskrona
+
+###
+
+GET http://localhost:5238/api/location?city=Borås
